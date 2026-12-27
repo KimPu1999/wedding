@@ -1327,6 +1327,334 @@ blockquote {
   text-transform: uppercase;
   cursor: pointer;
 }
+.cinematic-hero {
+  min-height: max(680px, 100svh);
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  color: #fffaf0;
+  background: var(--foreground);
+}
+.cinematic-hero__media,
+.cinematic-hero__overlay {
+  position: absolute;
+  inset: 0;
+}
+.cinematic-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.cinematic-hero__placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      color-mix(in srgb, var(--accent) 35%, transparent),
+      transparent 32%
+    ),
+    linear-gradient(
+      140deg,
+      color-mix(in srgb, var(--secondary) 72%, var(--foreground)),
+      var(--foreground)
+    );
+}
+.cinematic-hero__placeholder span {
+  font:
+    italic clamp(34px, 8vw, 100px) Georgia,
+    serif;
+  color: color-mix(in srgb, var(--background) 75%, transparent);
+  letter-spacing: 0.03em;
+}
+.cinematic-hero__placeholder i {
+  color: var(--accent);
+}
+.cinematic-hero__overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(25, 18, 14, 0.32),
+    rgba(25, 18, 14, 0.16) 45%,
+    rgba(25, 18, 14, 0.72)
+  );
+  z-index: 1;
+}
+.cinematic-hero__content {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 40px, 850px);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 110px 0 100px;
+  animation: hero-reveal 0.9s ease both;
+}
+.cinematic-hero__content .monogram {
+  color: #f1d49b;
+  border-color: #d7b976;
+  margin-bottom: 24px;
+}
+.cinematic-hero__content .monogram:after {
+  border-color: rgba(255, 250, 240, 0.4);
+}
+.cinematic-hero__content .eyebrow {
+  color: #ecd19b;
+  margin-bottom: 18px;
+}
+.cinematic-hero h1 {
+  color: #fffaf0;
+  font-size: clamp(44px, 8vw, 108px);
+  line-height: 0.95;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.15);
+}
+.cinematic-hero h1 em {
+  color: #e5c484;
+}
+.cinematic-hero .divider {
+  margin: 26px auto 18px;
+}
+.cinematic-hero .divider span {
+  background: rgba(255, 250, 240, 0.45);
+}
+.cinematic-hero .divider i {
+  color: #ecd19b;
+}
+.cinematic-hero__tagline {
+  font:
+    italic clamp(17px, 2.1vw, 24px) Georgia,
+    serif;
+  margin: 0 0 10px;
+  color: #fffaf0;
+}
+.cinematic-hero__guest,
+.cinematic-hero__message {
+  max-width: 620px;
+  margin: 7px auto;
+  color: rgba(255, 250, 240, 0.82);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.cinematic-hero__guest {
+  color: #ecd19b;
+}
+.cinematic-hero .wedding-date-display {
+  margin: 14px 0 24px;
+}
+.wedding-date-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: var(--primary);
+  text-align: center;
+}
+.cinematic-hero .wedding-date-display {
+  color: #fffaf0;
+}
+.wedding-date-display span {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 9px;
+}
+.wedding-date-display strong {
+  font:
+    31px Georgia,
+    serif;
+  font-weight: 400;
+}
+.wedding-date-display small {
+  color: inherit;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+.wedding-date-display.is-stacked {
+  flex-direction: column;
+  gap: 3px;
+  margin: 30px 0;
+}
+.wedding-date-display.is-stacked strong {
+  font-size: 78px;
+  line-height: 0.8;
+  color: var(--primary);
+}
+.wedding-date-display.is-stacked span:first-child {
+  color: var(--primary);
+}
+.cinematic-hero__action {
+  background: #fffaf0;
+  color: #49392c;
+}
+.hero-scroll-indicator {
+  position: absolute;
+  z-index: 2;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255, 250, 240, 0.82);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+}
+.hero-scroll-indicator span {
+  height: 36px;
+  width: 1px;
+  background: #ecd19b;
+  animation: scroll-line 2.4s ease-in-out infinite;
+}
+@keyframes scroll-line {
+  0%,
+  100% {
+    transform: scaleY(0.5);
+    transform-origin: top;
+    opacity: 0.5;
+  }
+  50% {
+    transform: scaleY(1);
+    transform-origin: top;
+    opacity: 1;
+  }
+}
+@keyframes hero-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.announcement {
+  background: var(--surface);
+  text-align: center;
+}
+.announcement__inner {
+  max-width: 760px;
+  margin: auto;
+}
+.announcement__inner h2 {
+  font-size: clamp(42px, 6vw, 78px);
+}
+.announcement__inner p:last-child {
+  color: var(--muted);
+  margin-top: 20px;
+}
+.announcement .ring-mark {
+  margin: 30px auto 10px;
+}
+.photo-story {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: clamp(30px, 9vw, 120px);
+  align-items: center;
+  background: var(--background);
+}
+.photo-story__copy {
+  max-width: 400px;
+}
+.photo-story__copy > p:last-child {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-top: 26px;
+}
+.photo-story__frames {
+  min-height: 540px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+.photo-story__frames .wedding-image:first-child {
+  width: 45%;
+  transform: translateY(-35px);
+}
+.photo-story__frames .wedding-image:last-child {
+  width: 48%;
+  transform: translateY(45px);
+}
+.save-date {
+  background: var(--secondary);
+  text-align: center;
+}
+.save-date__inner {
+  max-width: 680px;
+  margin: auto;
+}
+.save-date__inner > p:last-of-type {
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+.save-date .button {
+  margin-top: 4px;
+}
+.closing {
+  text-align: center;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.closing .divider {
+  margin-bottom: 32px;
+}
+.closing h2 {
+  margin-top: 10px;
+}
+@media (max-width: 760px) {
+  .cinematic-hero {
+    min-height: max(650px, 100svh);
+  }
+  .cinematic-hero__content {
+    padding: 110px 0 86px;
+  }
+  .cinematic-hero h1 {
+    font-size: clamp(38px, 12vw, 64px);
+  }
+  .cinematic-hero__message {
+    font-size: 13px;
+    max-width: 340px;
+  }
+  .cinematic-hero .wedding-date-display {
+    flex-wrap: wrap;
+    max-width: 280px;
+  }
+  .photo-story {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .photo-story__frames {
+    min-height: 430px;
+  }
+  .photo-story__frames .wedding-image:first-child {
+    width: 48%;
+  }
+  .photo-story__frames .wedding-image:last-child {
+    width: 49%;
+  }
+  .wedding-date-display.is-stacked strong {
+    font-size: 64px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-hero__content {
+    animation: none;
+  }
+  .hero-scroll-indicator span {
+    animation: none;
+  }
+}
 @media (max-height: 680px) {
   .invitation-opening {
     padding-top: 18px;

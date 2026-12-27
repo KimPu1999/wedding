@@ -1,6 +1,6 @@
 # EVERAFTER
 
-Premium, bilingual, static wedding invitation foundation for **Aiden & Elena**. Phases 01–04 provide a mobile-first Next.js App Router invitation with local JSON wedding data, English/Myanmar localization, seven wedding themes, light/dark/system appearance, responsive navigation, luxury footer, and a CSS envelope opening experience—without backend services.
+Premium, bilingual, static wedding invitation foundation for **Aiden & Elena**. Phases 01–05 provide a mobile-first Next.js App Router invitation with local JSON wedding data, English/Myanmar localization, seven wedding themes, responsive navigation, luxury footer, a CSS envelope opening experience, and a cinematic homepage—without backend services.
 
 ## Run it
 
