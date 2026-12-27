@@ -16,13 +16,27 @@ import { WeddingEvents } from "@/components/events/WeddingEvents";
 import { WeddingGallery } from "@/components/gallery/WeddingGallery";
 import { WeddingVideoGallery } from "@/components/video/WeddingVideoGallery";
 import { WeddingMusic } from "@/components/music/WeddingMusic";
+import {
+  RomanticEffectsProvider,
+  useRomanticEffects,
+} from "@/components/effects/RomanticEffectsProvider";
+import { RomanticEffectsLayer } from "@/components/effects/RomanticEffectsLayer";
+import { AnimationToggle } from "@/components/effects/AnimationToggle";
+import { AnimatedFloralBorder } from "@/components/floral/AnimatedFloralBorder";
 const wedding = data as WeddingConfig;
-export default function Home() {
+function HomeContent() {
   const { language, t } = useInvitation();
+  const { celebrate } = useRomanticEffects();
   const text = (value: { en: string; my: string }) => value[language];
   return (
     <>
-      <InvitationOpening onComplete={() => document.getElementById("main-content")?.focus()} />
+      <RomanticEffectsLayer />
+      <InvitationOpening
+        onComplete={() => {
+          celebrate();
+          document.getElementById("main-content")?.focus();
+        }}
+      />
       <a className="skip-link" href="#main-content">
         {t("skipToContent")}
       </a>
@@ -30,6 +44,7 @@ export default function Home() {
       <main id="main-content" tabIndex={-1}>
         <div className="page-frame">
           <FloralCorners />
+          <AnimatedFloralBorder />
           <WeddingHero />
           <HomepageSections />
           <section id="day" className="day section-pad">
@@ -80,6 +95,14 @@ export default function Home() {
           <WeddingFooter />
         </div>
       </main>
+      <AnimationToggle />
     </>
+  );
+}
+export default function Home() {
+  return (
+    <RomanticEffectsProvider>
+      <HomeContent />
+    </RomanticEffectsProvider>
   );
 }

@@ -46,3 +46,7 @@ Video metadata is configured in `src/data/videos.json` and is intentionally empt
 ## Phase 12 wedding music
 
 Music metadata is configured in `src/data/music.json` and is intentionally empty until approved local recordings and publication rights are supplied. See `docs/PHASE-12-IMPLEMENTATION.md`, `docs/WEDDING-MUSIC.md`, and `docs/MUSIC-LICENSING.md` before enabling audio.
+
+## Phase 13 romantic animations
+
+Romantic decoration uses one bounded Canvas layer, typed theme palettes, a finite invitation celebration, local animation preferences, reduced-motion support, and an SVG floral fallback. See `docs/PHASE-13-IMPLEMENTATION.md`, `docs/ROMANTIC-ANIMATION-SYSTEM.md`, and `docs/ANIMATION-PERFORMANCE.md`. Advanced cursor, touch, and section-specific effects remain disabled until they have a clear interaction need and browser coverage.

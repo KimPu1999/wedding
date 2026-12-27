@@ -86,6 +86,9 @@ export const translations = {
     muteMusic: "Mute",
     unmuteMusic: "Unmute",
     volume: "Volume",
+    enableAnimations: "Enable animations",
+    pauseEffects: "Pause effects",
+    reducedMotion: "Reduced motion",
   },
   my: {
     home: "ပင်မ",
@@ -172,6 +175,9 @@ export const translations = {
     muteMusic: "အသံပိတ်ရန်",
     unmuteMusic: "အသံဖွင့်ရန်",
     volume: "အသံအတိုးအကျယ်",
+    enableAnimations: "လှုပ်ရှားမှုများ ဖွင့်ရန်",
+    pauseEffects: "အလှဆင်လှုပ်ရှားမှုများ ခေတ္တရပ်ရန်",
+    reducedMotion: "လှုပ်ရှားမှု လျှော့ချခြင်း",
   },
 } as const;
 
