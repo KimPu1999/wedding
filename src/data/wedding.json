@@ -1,0 +1,61 @@
+{
+  "site": {
+    "name": "EVERAFTER",
+    "tagline": "Two Hearts, One Beautiful Journey.",
+    "defaultLanguage": "my",
+    "defaultTheme": "royal-ivory-gold",
+    "defaultAppearance": "light",
+    "description": "A celebration of love, family, and the beginning of forever."
+  },
+  "couple": {
+    "initials": "A · E",
+    "groom": {
+      "name": { "en": "Aiden", "my": "အိုင်ဒင်" },
+      "initial": "A",
+      "role": { "en": "The Groom", "my": "သတို့သား" },
+      "bio": {
+        "en": "Kind-hearted, curious, and always ready for the next adventure.",
+        "my": "နူးညံ့ကြင်နာပြီး စူးစမ်းလိုစိတ်ရှိသူ၊ စွန့်စားခရီးသစ်များအတွက် အမြဲအဆင်သင့်ရှိသူ။"
+      }
+    },
+    "bride": {
+      "name": { "en": "Elena", "my": "အယ်လီနာ" },
+      "initial": "E",
+      "role": { "en": "The Bride", "my": "သတို့သမီး" },
+      "bio": {
+        "en": "A gentle soul with a bright laugh and a beautiful way of seeing the world.",
+        "my": "တောက်ပသောရယ်သံနှင့် ကမ္ဘာကြီးကို လှပစွာမြင်တတ်သော နူးညံ့သိမ်မွေ့သူ။"
+      }
+    }
+  },
+  "wedding": {
+    "date": "2027-02-14",
+    "time": "10:00",
+    "timezone": "Asia/Yangon",
+    "dateTime": "2027-02-14T10:00:00+06:30",
+    "venue": { "en": "The Garden House", "my": "ဂါဒင်ဟောက်စ်" },
+    "address": { "en": "A quiet garden, Yangon", "my": "ရန်ကုန်မြို့ရှိ တိတ်ဆိတ်သောဥယျာဉ်" },
+    "mapsUrl": ""
+  },
+  "invitation": {
+    "message": {
+      "en": "Together with our families, we joyfully invite you to celebrate our wedding.",
+      "my": "မိသားစုများနှင့်အတူ ကျွန်ုပ်တို့၏ မင်္ဂလာပွဲသို့ တက်ရောက်ချီးမြှင့်ပေးပါရန် လှိုက်လှဲစွာ ဖိတ်ကြားအပ်ပါသည်။"
+    },
+    "quote": {
+      "en": "Whatever our souls are made of, his and mine are the same.",
+      "my": "ကျွန်ုပ်တို့၏ဝိညာဉ်များသည် တစ်မျိုးတည်းဖြင့် ဖန်ဆင်းထားသကဲ့သို့ တစ်ဦးနှင့်တစ်ဦး အမြဲတူညီကြသည်။"
+    },
+    "hashtag": "#AidenAndElena"
+  },
+  "features": {
+    "countdown": true,
+    "loveStory": true,
+    "gallery": true,
+    "ceremony": true,
+    "music": false,
+    "rsvp": false,
+    "dressCode": true,
+    "sharing": true
+  }
+}
