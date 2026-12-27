@@ -2391,6 +2391,86 @@ figcaption {
 .love-story {
   background: var(--secondary);
 }
+.wedding-events {
+  background: var(--surface);
+}
+.event-introduction {
+  max-width: 650px;
+  margin: 0 auto 64px;
+  text-align: center;
+}
+.event-introduction .monogram {
+  margin: 18px auto 24px;
+}
+.event-introduction h2 {
+  margin-bottom: 16px;
+}
+.event-introduction > p:last-child {
+  color: var(--muted);
+  font:
+    19px/1.8 Georgia,
+    serif;
+}
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1020px;
+  margin: auto;
+}
+.event-card {
+  border: 1px solid var(--border);
+  background: var(--background);
+  padding: clamp(25px, 4vw, 48px);
+}
+.event-card h3 {
+  font:
+    400 clamp(28px, 3vw, 42px) Georgia,
+    serif;
+  margin: 10px 0 20px;
+  overflow-wrap: anywhere;
+}
+.event-card > p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-top: 24px;
+}
+.event-card .wedding-date-display {
+  align-items: flex-start;
+  text-align: left;
+}
+.event-card__venue {
+  border-top: 1px solid var(--border);
+  margin-top: 26px;
+  padding-top: 20px;
+}
+.event-card__venue span,
+.event-card__venue strong,
+.event-card__venue small {
+  display: block;
+}
+.event-card__venue span {
+  color: var(--primary);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.event-card__venue strong {
+  font:
+    22px Georgia,
+    serif;
+  margin-top: 8px;
+}
+.event-card__venue small {
+  color: var(--muted);
+  line-height: 1.7;
+  margin-top: 5px;
+}
+.event-card__status {
+  color: var(--primary);
+  display: block;
+  margin-top: 22px;
+}
 .love-story-introduction {
   max-width: 650px;
   margin: 0 auto 70px;

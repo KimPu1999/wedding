@@ -11,6 +11,7 @@ describe("navigation system", () => {
       "couple",
       "countdown",
       "love-story",
+      "events",
       "day",
       "story",
     ]);

@@ -1,0 +1,18 @@
+{
+  "events": [
+    {
+      "id": "wedding-ceremony",
+      "category": "ceremony",
+      "title": { "en": "Wedding Ceremony", "my": "မင်္ဂလာအခမ်းအနား" },
+      "description": {
+        "en": "Together with our families, we invite you to celebrate our wedding.",
+        "my": "မိသားစုများနှင့်အတူ ကျွန်ုပ်တို့၏ မင်္ဂလာပွဲသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် မေတ္တာဖြင့် ဖိတ်ကြားအပ်ပါသည်။"
+      },
+      "dateSource": "wedding",
+      "scheduleState": "confirmed",
+      "featured": true,
+      "enabled": true,
+      "order": 1
+    }
+  ]
+}

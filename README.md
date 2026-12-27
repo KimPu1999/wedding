@@ -30,3 +30,7 @@ Countdown and calendar presentation are configured in `src/config/countdown.conf
 ## Phase 08 love story
 
 Relationship milestones are configured in `src/data/love-story.json`; memories remain empty by default in `src/data/memories.json`. See `docs/PHASE-08-IMPLEMENTATION.md` and `docs/LOVE-STORY.md` before publishing approved personal history or photographs.
+
+## Phase 09 events
+
+The primary ceremony is configured in `src/data/events.json` and derives its schedule and venue from canonical `src/data/wedding.json`. Reception, guest instructions, venues, and program items remain empty until approved data is supplied. See `docs/PHASE-09-IMPLEMENTATION.md`.

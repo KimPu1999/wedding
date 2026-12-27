@@ -61,6 +61,10 @@ export const translations = {
     yearsTogether: "years together",
     monthsTogether: "months",
     daysTogether: "days",
+    weddingEvents: "Wedding Events",
+    weddingCeremony: "Wedding Ceremony",
+    weddingVenue: "Wedding venue",
+    tentative: "Tentative",
   },
   my: {
     home: "ပင်မ",
@@ -122,6 +126,10 @@ export const translations = {
     yearsTogether: "အတူဖြတ်သန်းခဲ့သော နှစ်များ",
     monthsTogether: "လ",
     daysTogether: "ရက်",
+    weddingEvents: "မင်္ဂလာပွဲ အခမ်းအနားများ",
+    weddingCeremony: "မင်္ဂလာအခမ်းအနား",
+    weddingVenue: "မင်္ဂလာပွဲကျင်းပမည့်နေရာ",
+    tentative: "အချိန်အတည်မပြုရသေးပါ",
   },
 } as const;
 
