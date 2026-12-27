@@ -13,6 +13,7 @@ import { WeddingHero } from "@/components/hero/WeddingHero";
 import { HomepageSections } from "@/components/home/HomepageSections";
 import { WeddingCalendar } from "@/components/calendar/WeddingCalendar";
 import { WeddingEvents } from "@/components/events/WeddingEvents";
+import { WeddingGallery } from "@/components/gallery/WeddingGallery";
 const wedding = data as WeddingConfig;
 export default function Home() {
   const { language, t } = useInvitation();
@@ -62,6 +63,7 @@ export default function Home() {
           </section>
           <WeddingCalendar date={wedding.wedding.date} />
           <WeddingEvents />
+          <WeddingGallery />
           <section className="closing section-pad">
             <Divider />
             <p className="eyebrow">08 &nbsp; / &nbsp; {t("thankYou")}</p>

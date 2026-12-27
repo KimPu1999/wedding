@@ -34,3 +34,7 @@ Relationship milestones are configured in `src/data/love-story.json`; memories r
 ## Phase 09 events
 
 The primary ceremony is configured in `src/data/events.json` and derives its schedule and venue from canonical `src/data/wedding.json`. Reception, guest instructions, venues, and program items remain empty until approved data is supplied. See `docs/PHASE-09-IMPLEMENTATION.md`.
+
+## Phase 10 gallery
+
+Gallery metadata is configured in `src/data/gallery.json`; it is intentionally empty until approved local photographs are supplied. See `docs/PHASE-10-IMPLEMENTATION.md`, `docs/GALLERY-CONFIGURATION.md`, and `docs/PHOTO-PRIVACY.md` before publishing media.
