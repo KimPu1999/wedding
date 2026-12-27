@@ -81,6 +81,11 @@ export const translations = {
     skipBackward: "Skip backward 10 seconds",
     skipForward: "Skip forward 10 seconds",
     playbackSpeed: "Playback speed",
+    playMusic: "Play music",
+    pauseMusic: "Pause music",
+    muteMusic: "Mute",
+    unmuteMusic: "Unmute",
+    volume: "Volume",
   },
   my: {
     home: "ပင်မ",
@@ -162,6 +167,11 @@ export const translations = {
     skipBackward: "၁၀ စက္ကန့် နောက်ပြန်သွားရန်",
     skipForward: "၁၀ စက္ကန့် ရှေ့သို့သွားရန်",
     playbackSpeed: "ဖွင့်ပြသမှုအမြန်နှုန်း",
+    playMusic: "သီချင်းဖွင့်ရန်",
+    pauseMusic: "သီချင်းခေတ္တရပ်ရန်",
+    muteMusic: "အသံပိတ်ရန်",
+    unmuteMusic: "အသံဖွင့်ရန်",
+    volume: "အသံအတိုးအကျယ်",
   },
 } as const;
 

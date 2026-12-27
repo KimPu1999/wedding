@@ -42,3 +42,7 @@ Gallery metadata is configured in `src/data/gallery.json`; it is intentionally e
 ## Phase 11 wedding films
 
 Video metadata is configured in `src/data/videos.json` and is intentionally empty until approved local footage and poster images are supplied. See `docs/PHASE-11-IMPLEMENTATION.md`, `docs/VIDEO-PLAYER.md`, and `docs/MEDIA-PRIVACY.md` before publishing films.
+
+## Phase 12 wedding music
+
+Music metadata is configured in `src/data/music.json` and is intentionally empty until approved local recordings and publication rights are supplied. See `docs/PHASE-12-IMPLEMENTATION.md`, `docs/WEDDING-MUSIC.md`, and `docs/MUSIC-LICENSING.md` before enabling audio.

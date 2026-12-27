@@ -2737,6 +2737,40 @@ figcaption {
   width: 44px;
   height: 44px;
 }
+.wedding-audio-player {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 14px;
+}
+.audio-player__controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.audio-player__controls button {
+  display: grid;
+  place-items: center;
+  min-width: 40px;
+  min-height: 40px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--heading);
+  cursor: pointer;
+}
+.audio-player__controls > span {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+}
+.audio-player__controls input {
+  accent-color: var(--primary);
+  max-width: 110px;
+}
+.music-introduction {
+  max-width: 620px;
+  margin: auto;
+  text-align: center;
+}
 .love-story-introduction {
   max-width: 650px;
   margin: 0 auto 70px;
