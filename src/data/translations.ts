@@ -74,6 +74,13 @@ export const translations = {
     zoomIn: "Zoom in",
     zoomOut: "Zoom out",
     resetZoom: "Reset zoom",
+    watchFilm: "Watch film",
+    closeVideo: "Close video",
+    playVideo: "Play",
+    pauseVideo: "Pause",
+    skipBackward: "Skip backward 10 seconds",
+    skipForward: "Skip forward 10 seconds",
+    playbackSpeed: "Playback speed",
   },
   my: {
     home: "ပင်မ",
@@ -148,6 +155,13 @@ export const translations = {
     zoomIn: "ပုံချဲ့ရန်",
     zoomOut: "ပုံချုံ့ရန်",
     resetZoom: "မူလအရွယ်အစားသို့ ပြန်ထားရန်",
+    watchFilm: "ဗီဒီယိုကြည့်ရန်",
+    closeVideo: "ဗီဒီယိုပိတ်ရန်",
+    playVideo: "ဖွင့်ရန်",
+    pauseVideo: "ခေတ္တရပ်ရန်",
+    skipBackward: "၁၀ စက္ကန့် နောက်ပြန်သွားရန်",
+    skipForward: "၁၀ စက္ကန့် ရှေ့သို့သွားရန်",
+    playbackSpeed: "ဖွင့်ပြသမှုအမြန်နှုန်း",
   },
 } as const;
 

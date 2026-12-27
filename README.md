@@ -38,3 +38,7 @@ The primary ceremony is configured in `src/data/events.json` and derives its sch
 ## Phase 10 gallery
 
 Gallery metadata is configured in `src/data/gallery.json`; it is intentionally empty until approved local photographs are supplied. See `docs/PHASE-10-IMPLEMENTATION.md`, `docs/GALLERY-CONFIGURATION.md`, and `docs/PHOTO-PRIVACY.md` before publishing media.
+
+## Phase 11 wedding films
+
+Video metadata is configured in `src/data/videos.json` and is intentionally empty until approved local footage and poster images are supplied. See `docs/PHASE-11-IMPLEMENTATION.md`, `docs/VIDEO-PLAYER.md`, and `docs/MEDIA-PRIVACY.md` before publishing films.

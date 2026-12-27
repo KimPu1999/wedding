@@ -2624,6 +2624,119 @@ figcaption {
   display: flex;
   gap: 8px;
 }
+.wedding-video-gallery {
+  background: var(--background);
+}
+.video-introduction {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+.video-introduction h2 {
+  margin: 16px auto;
+}
+.video-introduction p:last-child {
+  color: var(--muted);
+  font:
+    19px/1.8 Georgia,
+    serif;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  max-width: 1060px;
+  margin: auto;
+}
+.video-card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--heading);
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+.video-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.video-card strong,
+.video-card span {
+  display: block;
+  padding: 14px 18px 0;
+}
+.video-card strong {
+  font:
+    22px Georgia,
+    serif;
+}
+.video-card span {
+  color: var(--primary);
+  padding-bottom: 18px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.wedding-video-player {
+  width: min(92vw, 1100px);
+  background: #111;
+}
+.wedding-video-player video {
+  display: block;
+  width: 100%;
+  max-height: 75vh;
+  background: #000;
+}
+.video-player__controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  color: white;
+}
+.video-player__controls button {
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 30%);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  min-width: 38px;
+  min-height: 38px;
+}
+.video-player__controls span {
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+}
+.video-player__controls select {
+  background: #111;
+  color: white;
+  border: 1px solid rgb(255 255 255 / 30%);
+  padding: 8px;
+}
+.video-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: rgb(12 10 12 / 96%);
+}
+.video-lightbox__close {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  z-index: 1;
+  border: 1px solid rgb(255 255 255 / 40%);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 28px;
+  width: 44px;
+  height: 44px;
+}
 .love-story-introduction {
   max-width: 650px;
   margin: 0 auto 70px;
