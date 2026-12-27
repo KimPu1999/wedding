@@ -1,43 +1,59 @@
 "use client";
-import { useEffect, useState } from "react";
+
 import { useInvitation } from "@/contexts/InvitationContext";
-function getRemaining(target: string) {
-  const difference = Math.max(0, new Date(target).getTime() - Date.now());
-  return {
-    days: Math.floor(difference / 86400000),
-    hours: Math.floor(difference / 3600000) % 24,
-    minutes: Math.floor(difference / 60000) % 60,
-    seconds: Math.floor(difference / 1000) % 60,
-  };
+import { countdownConfig } from "@/config/countdown.config";
+import { useWeddingCountdown } from "@/hooks/useWeddingCountdown";
+import { formatNumber } from "@/lib/countdown";
+import type { CountdownValue } from "@/types/countdown";
+
+export function Countdown({ target, timeZone }: { target: string; timeZone: string }) {
+  const { language, t } = useInvitation();
+  const { value, status } = useWeddingCountdown(target, timeZone, countdownConfig.updateInterval);
+  if (!value) return <p className="countdown-fallback">{t("countdownUnavailable")}</p>;
+  if (status === "celebrating")
+    return (
+      <div className="countdown-status" role="status">
+        <strong>{t("weddingDay")}</strong>
+        <span>{t("ourBeautifulDay")}</span>
+      </div>
+    );
+  if (status === "completed")
+    return (
+      <div className="countdown-status" role="status">
+        <strong>{t("happilyEverAfter")}</strong>
+        <span>{t("postWeddingMessage")}</span>
+      </div>
+    );
+  return <CountdownDisplay value={value} language={language} t={t} />;
 }
-export function Countdown({ target }: { target: string }) {
-  const { t } = useInvitation();
-  const [time, setTime] = useState(() => getRemaining(target));
-  useEffect(() => {
-    const timer = window.setInterval(() => setTime(getRemaining(target)), 1000);
-    return () => window.clearInterval(timer);
-  }, [target]);
+
+function CountdownDisplay({
+  value,
+  language,
+  t,
+}: {
+  value: CountdownValue;
+  language: "en" | "my";
+  t: (key: never) => string;
+}) {
+  const units = [
+    [value.days, t("days" as never)],
+    [value.hours, t("hours" as never)],
+    [value.minutes, t("minutes" as never)],
+    [value.seconds, t("seconds" as never)],
+  ] as const;
   return (
-    <div className="countdown" aria-label="Countdown to wedding">
-      <div>
-        <strong>{time.days}</strong>
-        <span>{t("days")}</span>
-      </div>
-      <b>:</b>
-      <div>
-        <strong>{String(time.hours).padStart(2, "0")}</strong>
-        <span>{t("hours")}</span>
-      </div>
-      <b>:</b>
-      <div>
-        <strong>{String(time.minutes).padStart(2, "0")}</strong>
-        <span>{t("minutes")}</span>
-      </div>
-      <b>:</b>
-      <div>
-        <strong>{String(time.seconds).padStart(2, "0")}</strong>
-        <span>{t("seconds")}</span>
-      </div>
+    <div
+      className={`countdown countdown--${countdownConfig.variant}`}
+      aria-label={`${t("weddingCountdown" as never)}: ${value.days} ${t("days" as never)}, ${value.hours} ${t("hours" as never)}, ${value.minutes} ${t("minutes" as never)}, ${value.seconds} ${t("seconds" as never)}`}
+    >
+      {units.map(([number, label], index) => (
+        <div className="countdown-unit" key={label}>
+          <strong>{formatNumber(number, countdownConfig.numeralSystem, language)}</strong>
+          <span>{label}</span>
+          {index < units.length - 1 && <b aria-hidden="true">:</b>}
+        </div>
+      ))}
     </div>
   );
 }

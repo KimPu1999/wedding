@@ -11,6 +11,7 @@ import { WeddingFooter } from "@/components/layout/WeddingFooter";
 import { InvitationOpening } from "@/components/invitation/InvitationOpening";
 import { WeddingHero } from "@/components/hero/WeddingHero";
 import { HomepageSections } from "@/components/home/HomepageSections";
+import { WeddingCalendar } from "@/components/calendar/WeddingCalendar";
 const wedding = data as WeddingConfig;
 export default function Home() {
   const { language, t } = useInvitation();
@@ -54,8 +55,11 @@ export default function Home() {
                 <small>{text(wedding.wedding.address)}</small>
               </div>
             </div>
-            <Countdown target={wedding.wedding.dateTime} />
+            <div id="countdown">
+              <Countdown target={wedding.wedding.dateTime} timeZone={wedding.wedding.timezone} />
+            </div>
           </section>
+          <WeddingCalendar date={wedding.wedding.date} />
           <section className="closing section-pad">
             <Divider />
             <p className="eyebrow">08 &nbsp; / &nbsp; {t("thankYou")}</p>

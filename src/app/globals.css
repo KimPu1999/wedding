@@ -454,6 +454,95 @@ h3 {
   font-weight: 400;
   font-size: 22px;
 }
+.countdown-unit {
+  position: relative;
+  min-width: 92px;
+  text-align: center;
+}
+.countdown-unit strong {
+  font-variant-numeric: tabular-nums;
+}
+.countdown-unit b {
+  position: absolute;
+  right: -8px;
+  top: 18px;
+}
+.countdown-status,
+.countdown-fallback {
+  text-align: center;
+  margin: 48px auto 0;
+}
+.countdown-status strong,
+.countdown-status span {
+  display: block;
+}
+.countdown-status strong {
+  color: var(--primary);
+  font:
+    400 clamp(28px, 4vw, 48px) Georgia,
+    serif;
+}
+.countdown-status span,
+.countdown-fallback {
+  color: var(--muted);
+  line-height: 1.8;
+}
+.wedding-calendar {
+  background: var(--background);
+}
+.calendar-shell {
+  max-width: 740px;
+  margin: auto;
+  border: 1px solid var(--border);
+  padding: clamp(18px, 4vw, 42px);
+}
+.calendar-weekdays,
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+}
+.calendar-weekdays {
+  color: var(--primary);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.calendar-day {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  position: relative;
+  color: var(--heading);
+  font-size: clamp(13px, 2vw, 18px);
+  border: 1px solid transparent;
+}
+.calendar-day.is-wedding-day {
+  border-color: var(--accent);
+  color: var(--primary);
+  font-weight: 700;
+}
+.calendar-day.is-wedding-day::after {
+  content: "♥";
+  position: absolute;
+  bottom: 7%;
+  color: var(--accent);
+  font-size: 10px;
+}
+.calendar-day.is-empty {
+  opacity: 0;
+}
+.calendar-legend {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 20px 0 0;
+  text-align: center;
+}
+.calendar-legend span {
+  color: var(--accent);
+}
 .story {
   text-align: center;
   min-height: 65vh;
@@ -630,6 +719,12 @@ blockquote {
   .countdown span {
     font-size: 7px;
     letter-spacing: 0.08em;
+  }
+  .countdown-unit {
+    min-width: 62px;
+  }
+  .countdown-unit b {
+    right: -5px;
   }
   .footer-bottom {
     flex-direction: column;

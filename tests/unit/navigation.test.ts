@@ -9,6 +9,7 @@ describe("navigation system", () => {
       "top",
       "invitation",
       "couple",
+      "countdown",
       "day",
       "story",
     ]);
