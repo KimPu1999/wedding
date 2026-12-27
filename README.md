@@ -1,6 +1,6 @@
 # EVERAFTER
 
-Premium, bilingual, static wedding invitation foundation for **Aiden & Elena**. Phases 01–05 provide a mobile-first Next.js App Router invitation with local JSON wedding data, English/Myanmar localization, seven wedding themes, responsive navigation, luxury footer, a CSS envelope opening experience, and a cinematic homepage—without backend services.
+Premium, bilingual, static wedding invitation foundation for **Aiden & Elena**. Phases 01–06 provide a mobile-first Next.js App Router invitation with local JSON wedding data, English/Myanmar localization, seven wedding themes, responsive navigation, luxury footer, a CSS envelope opening experience, a cinematic homepage, and configurable couple profiles—without backend services.
 
 ## Run it
 
@@ -18,3 +18,7 @@ The production output is static and can be hosted on Vercel, GitHub Pages, Netli
 Edit `src/data/wedding.json` to change names, date, venue, copy, and feature flags. Reusable UI is in `src/components`, and the design tokens live at the top of `src/app/globals.css`.
 
 The sample content is demonstration data. Static-site content is publicly retrievable by visitors, and localStorage is preference storage—not a secure database.
+
+## Phase 06 profiles
+
+Couple presentation is configured in `src/config/couple.config.ts`; family and personal love-message data are intentionally empty by default in `src/data/family.json` and `src/data/love-messages.json`. See `docs/PHASE-06-IMPLEMENTATION.md`, `docs/COUPLE-PROFILE-SYSTEM.md`, and `docs/PRIVACY.md` before adding approved personal information or portraits.

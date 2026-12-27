@@ -5,6 +5,9 @@ import { useInvitation } from "@/contexts/InvitationContext";
 import { WeddingDateDisplay } from "@/components/wedding/WeddingDateDisplay";
 import { Monogram, RingMark } from "@/components/decorations/Ornaments";
 import { WeddingImage } from "@/components/wedding/WeddingImage";
+import { CoupleSection } from "@/components/couple/CoupleSection";
+import { FamilySection } from "@/components/family/FamilySection";
+import { LoveMessagesSection } from "@/components/love-messages/LoveMessagesSection";
 export function HomepageSections() {
   const { language, t } = useInvitation();
   const wedding = data as WeddingConfig;
@@ -77,29 +80,9 @@ export function HomepageSections() {
           />
         </div>
       </section>
-      <section id="couple" className="couple section-pad">
-        <div className="section-heading">
-          <p className="eyebrow">05 &nbsp; / &nbsp; {t("meetCouple")}</p>
-          <h2>
-            Two souls,
-            <br />
-            <i>one story.</i>
-          </h2>
-        </div>
-        <div className="couple-grid">
-          {[wedding.couple.groom, wedding.couple.bride].map((person) => (
-            <article className="person" key={person.initial}>
-              <div className="person-photo">
-                <span>{person.initial}</span>
-              </div>
-              <p className="eyebrow">{person.role[language]}</p>
-              <h3>{person.name[language]}</h3>
-              <p>{person.bio[language]}</p>
-            </article>
-          ))}
-        </div>
-        <RingMark />
-      </section>
+      <CoupleSection />
+      <FamilySection />
+      <LoveMessagesSection />
       <section id="save-the-date" className="save-date section-pad">
         <div className="save-date__inner">
           <p className="eyebrow">06 &nbsp; / &nbsp; {t("saveTheDate")}</p>

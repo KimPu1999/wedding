@@ -42,8 +42,10 @@ export const homepageConfig = {
     { id: "romantic-quote", enabled: true, order: 4 },
     { id: "photo-story", enabled: true, order: 5 },
     { id: "couple", enabled: true, order: 6 },
-    { id: "family-blessing", enabled: false, order: 7 },
-    { id: "save-the-date", enabled: true, order: 8 },
-    { id: "events", enabled: true, order: 9 },
+    { id: "family", enabled: true, order: 7 },
+    { id: "love-messages", enabled: true, order: 8 },
+    { id: "family-blessing", enabled: false, order: 9 },
+    { id: "save-the-date", enabled: true, order: 10 },
+    { id: "events", enabled: true, order: 11 },
   ],
 } as const satisfies HomepageConfig;

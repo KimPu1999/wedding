@@ -1,0 +1,16 @@
+{
+  "families": [
+    {
+      "id": "groom-family",
+      "partnerId": "groom",
+      "enabled": false,
+      "members": []
+    },
+    {
+      "id": "bride-family",
+      "partnerId": "bride",
+      "enabled": false,
+      "members": []
+    }
+  ]
+}

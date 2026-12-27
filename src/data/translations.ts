@@ -46,6 +46,8 @@ export const translations = {
     replayInvitation: "Replay invitation",
     dearGuest: "Dear",
     openingInvitation: "Opening your invitation",
+    readMore: "Read more",
+    readLess: "Read less",
   },
   my: {
     home: "ပင်မ",
@@ -92,6 +94,8 @@ export const translations = {
     replayInvitation: "ဖိတ်စာ ပြန်ဖွင့်ရန်",
     dearGuest: "ချစ်ခင်လေးစားရပါသော",
     openingInvitation: "သင့်ဖိတ်စာကို ဖွင့်နေပါသည်",
+    readMore: "ဆက်လက်ဖတ်ရှုရန်",
+    readLess: "ပြန်လျှော့ရန်",
   },
 } as const;
 
