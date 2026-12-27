@@ -1,0 +1,36 @@
+export const weddingHeaderConfig = {
+  enabled: true,
+  variant: "transparent",
+  sticky: true,
+  solidOnScroll: true,
+  scrollThreshold: 48,
+  compactOnScroll: true,
+  hideOnScroll: false,
+  branding: {
+    showMonogram: true,
+    showWordmark: false,
+    showWeddingDate: false,
+    monogramStyle: "minimal",
+  },
+  navigation: {
+    enabled: true,
+    activeIndicator: "underline",
+    smoothScroll: true,
+    showSectionIndicator: false,
+  },
+  actions: {
+    showLanguageSwitcher: true,
+    showAppearanceSwitcher: true,
+    showThemeSwitcher: false,
+    showShareButton: false,
+  },
+  mobileMenu: {
+    variant: "fullscreen",
+    closeOnNavigation: true,
+    closeOnEscape: true,
+    showMonogram: true,
+    showWeddingDate: true,
+    showPreferences: true,
+  },
+  scrollProgress: { enabled: true },
+} as const;

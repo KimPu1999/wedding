@@ -3,7 +3,12 @@ test("homepage has invitation anchors and switches language", async ({ page }) =
   await page.goto("/");
   await expect(page.locator("h1")).toContainText("အိုင်ဒင်");
   await expect(page.locator("#invitation")).toBeVisible();
-  await page.locator("header").getByRole("button").first().click();
+  if (await page.locator(".menu-toggle").isVisible()) {
+    await page.locator(".menu-toggle").click();
+    await page.locator(".mobile-menu .header-actions .control-button").first().click();
+  } else {
+    await page.locator("header").getByRole("button").first().click();
+  }
   await expect(page.locator("#hero-title")).toContainText("Aiden");
 });
 test("mobile page does not overflow horizontally", async ({ page }) => {
