@@ -56,6 +56,11 @@ export const translations = {
     postWeddingMessage: "Thank you for being part of our beautiful wedding celebration.",
     weddingCalendar: "Wedding Calendar",
     weddingDate: "Wedding date",
+    ourLoveStory: "Our Love Story",
+    relationshipJourney: "Relationship journey",
+    yearsTogether: "years together",
+    monthsTogether: "months",
+    daysTogether: "days",
   },
   my: {
     home: "ပင်မ",
@@ -112,6 +117,11 @@ export const translations = {
     postWeddingMessage: "ကျွန်ုပ်တို့၏ မင်္ဂလာပွဲတွင် ပါဝင်ပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။",
     weddingCalendar: "မင်္ဂလာပွဲ ပြက္ခဒိန်",
     weddingDate: "မင်္ဂလာပွဲရက်",
+    ourLoveStory: "ကျွန်ုပ်တို့၏ အချစ်ဇာတ်လမ်း",
+    relationshipJourney: "ကျွန်ုပ်တို့၏ အချစ်ခရီး",
+    yearsTogether: "အတူဖြတ်သန်းခဲ့သော နှစ်များ",
+    monthsTogether: "လ",
+    daysTogether: "ရက်",
   },
 } as const;
 

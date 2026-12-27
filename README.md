@@ -1,6 +1,6 @@
 # EVERAFTER
 
-Premium, bilingual, static wedding invitation foundation for **Aiden & Elena**. Phases 01–07 provide a mobile-first Next.js App Router invitation with local JSON wedding data, English/Myanmar localization, seven wedding themes, responsive navigation, luxury footer, a CSS envelope opening experience, a cinematic homepage, configurable couple profiles, a live browser countdown, and a wedding calendar—without backend services.
+Premium, bilingual, static wedding invitation foundation for **Aiden & Elena**. Phases 01–08 provide a mobile-first Next.js App Router invitation with local JSON wedding data, English/Myanmar localization, seven wedding themes, responsive navigation, luxury footer, a CSS envelope opening experience, a cinematic homepage, configurable couple profiles, a live browser countdown, a wedding calendar, and a romantic relationship timeline—without backend services.
 
 ## Run it
 
@@ -26,3 +26,7 @@ Couple presentation is configured in `src/config/couple.config.ts`; family and p
 ## Phase 07 countdown
 
 Countdown and calendar presentation are configured in `src/config/countdown.config.ts` and `src/config/calendar.config.ts`. See `docs/PHASE-07-IMPLEMENTATION.md`, `docs/WEDDING-COUNTDOWN.md`, and `docs/TIMEZONE-MANAGEMENT.md` for date rules and device-clock limitations.
+
+## Phase 08 love story
+
+Relationship milestones are configured in `src/data/love-story.json`; memories remain empty by default in `src/data/memories.json`. See `docs/PHASE-08-IMPLEMENTATION.md` and `docs/LOVE-STORY.md` before publishing approved personal history or photographs.

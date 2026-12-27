@@ -1,0 +1,18 @@
+{
+  "relationship": { "startDate": null, "showDuration": false },
+  "milestones": [
+    {
+      "id": "wedding",
+      "category": "wedding",
+      "dateSource": "wedding",
+      "title": { "en": "Forever Begins", "my": "ဘဝခရီးသစ်၏အစ" },
+      "description": {
+        "en": "The beginning of a beautiful new chapter, celebrated with the people we love.",
+        "my": "ချစ်ခင်ရသူများနှင့်အတူ လှပသော ဘဝခရီးသစ်၏ အစကို အတူတကွ ဆင်နွှဲကြမည်။"
+      },
+      "images": [],
+      "order": 1,
+      "enabled": true
+    }
+  ]
+}

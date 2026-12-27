@@ -8,6 +8,7 @@ import { WeddingImage } from "@/components/wedding/WeddingImage";
 import { CoupleSection } from "@/components/couple/CoupleSection";
 import { FamilySection } from "@/components/family/FamilySection";
 import { LoveMessagesSection } from "@/components/love-messages/LoveMessagesSection";
+import { LoveStorySection } from "@/components/love-story/LoveStorySection";
 export function HomepageSections() {
   const { language, t } = useInvitation();
   const wedding = data as WeddingConfig;
@@ -81,6 +82,7 @@ export function HomepageSections() {
         </div>
       </section>
       <CoupleSection />
+      <LoveStorySection />
       <FamilySection />
       <LoveMessagesSection />
       <section id="save-the-date" className="save-date section-pad">
