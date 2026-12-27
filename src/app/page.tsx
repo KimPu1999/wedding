@@ -7,6 +7,7 @@ import { Divider, FloralCorners, Monogram, RingMark } from "@/components/decorat
 import { Countdown } from "@/components/wedding/Countdown";
 import { WeddingHeader } from "@/components/layout/WeddingHeader";
 import { WeddingFooter } from "@/components/layout/WeddingFooter";
+import { InvitationOpening } from "@/components/invitation/InvitationOpening";
 
 const wedding = data as WeddingConfig;
 const date = new Date(`${wedding.wedding.date}T12:00:00`);
@@ -23,6 +24,7 @@ export default function Home() {
   const text = (value: { en: string; my: string }) => value[language];
   return (
     <>
+      <InvitationOpening onComplete={() => document.getElementById("main-content")?.focus()} />
       <a className="skip-link" href="#main-content">
         {t("skipToContent")}
       </a>

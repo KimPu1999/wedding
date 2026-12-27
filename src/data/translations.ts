@@ -38,6 +38,13 @@ export const translations = {
     menuLabel: "Wedding navigation",
     skipToContent: "Skip to content",
     madeWithLove: "Made with love",
+    invitationWelcome: "You are cordially invited to celebrate our wedding.",
+    openInvitation: "Open invitation",
+    skipIntroduction: "Skip introduction",
+    continueWedding: "Continue to wedding",
+    replayInvitation: "Replay invitation",
+    dearGuest: "Dear",
+    openingInvitation: "Opening your invitation",
   },
   my: {
     home: "ပင်မ",
@@ -76,6 +83,13 @@ export const translations = {
     menuLabel: "မင်္ဂလာလမ်းညွှန်",
     skipToContent: "အကြောင်းအရာသို့ ကျော်ရန်",
     madeWithLove: "ချစ်ခြင်းဖြင့် ပြုလုပ်ထားသည်",
+    invitationWelcome: "ကျွန်ုပ်တို့၏ မင်္ဂလာပွဲသို့ တက်ရောက်ချီးမြှင့်ပေးပါရန် လှိုက်လှဲစွာ ဖိတ်ကြားအပ်ပါသည်။",
+    openInvitation: "ဖိတ်စာ ဖွင့်ရန်",
+    skipIntroduction: "မိတ်ဆက်မှုကို ကျော်ရန်",
+    continueWedding: "မင်္ဂလာပွဲသို့ ဆက်ရန်",
+    replayInvitation: "ဖိတ်စာ ပြန်ဖွင့်ရန်",
+    dearGuest: "ချစ်ခင်လေးစားရပါသော",
+    openingInvitation: "သင့်ဖိတ်စာကို ဖွင့်နေပါသည်",
   },
 } as const;
 

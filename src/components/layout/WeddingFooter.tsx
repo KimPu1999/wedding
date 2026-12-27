@@ -8,6 +8,7 @@ import { Monogram, FloralCorners, Divider } from "@/components/decorations/Ornam
 import { NavigationLink } from "@/components/navigation/NavigationLink";
 import { HeaderActions } from "@/components/layout/HeaderActions";
 import { BackToTop } from "@/components/layout/BackToTop";
+import { InvitationReplayButton } from "@/components/invitation/InvitationReplayButton";
 function displayDate(dateValue: string, language: "en" | "my") {
   return new Intl.DateTimeFormat(language === "my" ? "my-MM" : "en-US", {
     day: "numeric",
@@ -41,6 +42,7 @@ export function WeddingFooter() {
           </nav>
           <div className="wedding-footer__controls">
             <HeaderActions showShare={weddingFooterConfig.sharing.enabled} />
+            <InvitationReplayButton />
           </div>
           {weddingFooterConfig.copyright.enabled && (
             <div className="wedding-footer__bottom">
