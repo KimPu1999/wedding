@@ -48,5 +48,6 @@ export interface WeddingConfig {
     rsvp: boolean;
     dressCode: boolean;
     sharing: boolean;
+    venueGuide?: boolean;
   };
 }

@@ -23,6 +23,11 @@ import {
 import { RomanticEffectsLayer } from "@/components/effects/RomanticEffectsLayer";
 import { AnimationToggle } from "@/components/effects/AnimationToggle";
 import { AnimatedFloralBorder } from "@/components/floral/AnimatedFloralBorder";
+import { VenueGuideSection } from "@/components/venue/VenueGuideSection";
+import { DressCodeSection } from "@/components/dress-code/DressCodeSection";
+import { GuestInvitationTools } from "@/components/invitation/GuestInvitationTools";
+import { RsvpSection } from "@/components/rsvp/RsvpSection";
+import { GuestbookSection } from "@/components/guestbook/GuestbookSection";
 const wedding = data as WeddingConfig;
 function HomeContent() {
   const { language, t } = useInvitation();
@@ -80,9 +85,13 @@ function HomeContent() {
           </section>
           <WeddingCalendar date={wedding.wedding.date} />
           <WeddingEvents />
+          <VenueGuideSection />
+          <DressCodeSection />
           <WeddingGallery />
           <WeddingVideoGallery />
           <WeddingMusic />
+          <RsvpSection />
+          <GuestbookSection />
           <section className="closing section-pad">
             <Divider />
             <p className="eyebrow">08 &nbsp; / &nbsp; {t("thankYou")}</p>
@@ -95,6 +104,7 @@ function HomeContent() {
           <WeddingFooter />
         </div>
       </main>
+      <GuestInvitationTools />
       <AnimationToggle />
     </>
   );

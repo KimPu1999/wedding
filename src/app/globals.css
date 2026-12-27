@@ -151,6 +151,269 @@ nav a:hover {
 .animation-toggle:hover {
   border-color: var(--accent);
 }
+.venue-guide__card,
+.rsvp-success,
+.rsvp-form,
+.guestbook-form,
+.invitation-tools,
+.palette-card,
+.attire-card,
+.guestbook-card {
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--elevated-surface) 82%, transparent);
+  padding: clamp(22px, 4vw, 42px);
+}
+.venue-guide__card {
+  max-width: 820px;
+  margin: 0 auto;
+}
+.venue-guide__address {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.venue-guide__address span {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.venue-guide__address strong {
+  display: block;
+  margin-top: 8px;
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 400;
+}
+.venue-guide__actions,
+.venue-guide__map-links,
+.rsvp-success > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 24px;
+}
+.venue-guide__actions .button,
+.rsvp-success .button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.venue-guide__map-links {
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+}
+.venue-guide__map-links a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.venue-guide__details,
+.dress-code__guides,
+.dress-code__palettes,
+.guestbook-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 1000px;
+  margin: 26px auto 0;
+}
+.venue-guide__details article {
+  padding: 22px 0;
+  border-top: 1px solid var(--border);
+}
+.venue-guide__details h3,
+.travel-checklist h3,
+.venue-faq h3 {
+  margin: 0 0 10px;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--heading);
+}
+.venue-guide__details p,
+.travel-checklist li,
+.venue-faq p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.travel-checklist,
+.venue-faq {
+  max-width: 820px;
+  margin: 40px auto 0;
+}
+.travel-checklist ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  padding: 0;
+  list-style: none;
+}
+.travel-checklist li::before {
+  content: "✦";
+  color: var(--accent);
+  margin-right: 8px;
+}
+.venue-faq details {
+  border-top: 1px solid var(--border);
+  padding: 15px 0;
+}
+.venue-faq summary {
+  cursor: pointer;
+  color: var(--heading);
+}
+.dress-code__palettes {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.palette-card h3,
+.attire-card h3,
+.guestbook-card strong {
+  margin: 0;
+  color: var(--heading);
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 22px;
+}
+.palette-swatches {
+  display: flex;
+  gap: 8px;
+  margin: 22px 0 15px;
+}
+.palette-swatch {
+  width: 34px;
+  height: 34px;
+  border: 1px solid color-mix(in srgb, var(--heading) 20%, transparent);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.palette-card p,
+.attire-card p,
+.guestbook-card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.attire-card ul {
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.attire-card li {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.attire-card li svg {
+  flex: 0 0 auto;
+  color: var(--accent);
+  margin-top: 4px;
+}
+.rsvp-form,
+.guestbook-form {
+  display: grid;
+  gap: 18px;
+  max-width: 680px;
+  margin: 30px auto 0;
+}
+.rsvp-form label,
+.guestbook-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--heading);
+  font-size: 13px;
+}
+.rsvp-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.rsvp-form legend {
+  margin-bottom: 9px;
+  color: var(--heading);
+  font-size: 13px;
+}
+.rsvp-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.rsvp-options label,
+.rsvp-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rsvp-success {
+  max-width: 680px;
+  margin: 30px auto 0;
+  text-align: center;
+}
+.rsvp-success > svg {
+  color: var(--primary);
+}
+.guestbook-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.guestbook-card {
+  padding: 25px;
+}
+.guestbook-card strong,
+.guestbook-card small {
+  display: block;
+}
+.guestbook-card small {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.invitation-tools {
+  position: fixed;
+  left: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 24;
+  width: min(340px, calc(100vw - 32px));
+  padding: 12px 14px;
+}
+.invitation-tools summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  color: var(--heading);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.invitation-tools p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.invitation-tools .button {
+  margin-top: 10px;
+}
+.invitation-tools__links {
+  display: grid;
+  gap: 5px;
+  margin-top: 12px;
+}
+.invitation-tools__links button {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+  text-align: left;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
 @keyframes floral-draw {
   from {
     stroke-dashoffset: 1000;
@@ -3060,5 +3323,16 @@ figcaption {
   }
   .wedding-button {
     max-width: 100%;
+  }
+  .venue-guide__details,
+  .dress-code__guides,
+  .guestbook-grid {
+    grid-template-columns: 1fr;
+  }
+  .dress-code__palettes {
+    grid-template-columns: 1fr;
+  }
+  .invitation-tools {
+    bottom: max(68px, calc(env(safe-area-inset-bottom) + 58px));
   }
 }

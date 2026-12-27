@@ -54,7 +54,8 @@
     "gallery": true,
     "ceremony": true,
     "music": false,
-    "rsvp": false,
+    "rsvp": true,
+    "venueGuide": true,
     "dressCode": true,
     "sharing": true
   }

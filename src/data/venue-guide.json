@@ -1,0 +1,49 @@
+{
+  "venues": [
+    {
+      "id": "garden-house",
+      "name": { "en": "The Garden House", "my": "ဂါဒင်ဟောက်စ်" },
+      "address": { "en": "A quiet garden, Yangon", "my": "ရန်ကုန်မြို့ရှိ တိတ်ဆိတ်သောဥယျာဉ်" },
+      "description": {
+        "en": "A calm garden setting for the beginning of forever.",
+        "my": "ထာဝရဘဝ၏အစကို စတင်ရန် အေးချမ်းသောဥယျာဉ်နေရာ။"
+      },
+      "mapsUrl": "",
+      "parking": {
+        "en": "Please follow the venue team's parking signs on arrival.",
+        "my": "ရောက်ရှိချိန်တွင် နေရာအဖွဲ့၏ ကားရပ်ရန် ဆိုင်းဘုတ်များကို လိုက်နာပေးပါ။"
+      },
+      "arrival": {
+        "en": "Please arrive 30 minutes before the ceremony.",
+        "my": "မင်္ဂလာအခမ်းအနားမစမီ မိနစ် ၃၀ ကြိုတင်ရောက်ရှိပေးပါ။"
+      },
+      "accessibility": {
+        "en": "Ask the welcome team for step-free assistance.",
+        "my": "လှေကားမလိုသော အကူအညီအတွက် ကြိုဆိုရေးအဖွဲ့ကို မေးမြန်းနိုင်ပါသည်။"
+      },
+      "transport": {
+        "en": "Ride-hailing and private taxi drop-off are recommended.",
+        "my": "အငှားယာဉ် သို့မဟုတ် ကိုယ်ပိုင်တက္ကစီဖြင့် လာရောက်ရန် အကြံပြုပါသည်။"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": { "en": "When should I arrive?", "my": "ဘယ်အချိန် ရောက်ရှိသင့်ပါသလဲ။" },
+      "answer": {
+        "en": "Please arrive 30 minutes early so the ceremony can begin peacefully.",
+        "my": "အခမ်းအနားကို အေးချမ်းစွာ စတင်နိုင်ရန် မိနစ် ၃၀ ကြိုတင်ရောက်ရှိပေးပါ။"
+      }
+    },
+    {
+      "question": {
+        "en": "What is the easiest way to find the venue?",
+        "my": "နေရာကို ဘယ်လိုအလွယ်ဆုံး ရှာဖွေရမလဲ။"
+      },
+      "answer": {
+        "en": "Use the directions button to open a map search, then confirm your route before leaving.",
+        "my": "လမ်းညွှန်ခလုတ်ကို အသုံးပြု၍ မြေပုံရှာဖွေမှုကို ဖွင့်ပြီး မထွက်ခွာမီ လမ်းကြောင်းကို အတည်ပြုပေးပါ။"
+      }
+    }
+  ]
+}

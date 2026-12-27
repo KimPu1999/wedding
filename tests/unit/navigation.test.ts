@@ -14,6 +14,8 @@ describe("navigation system", () => {
       "events",
       "gallery",
       "day",
+      "venue",
+      "dress-code",
       "story",
     ]);
   });

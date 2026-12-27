@@ -10,6 +10,6 @@ describe("EVERAFTER wedding foundation", () => {
   });
   it("keeps feature flags explicit", () => {
     expect(data.features.countdown).toBe(true);
-    expect(data.features.rsvp).toBe(false);
+    expect(data.features.rsvp).toBe(true);
   });
 });

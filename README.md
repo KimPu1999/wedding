@@ -50,3 +50,7 @@ Music metadata is configured in `src/data/music.json` and is intentionally empty
 ## Phase 13 romantic animations
 
 Romantic decoration uses one bounded Canvas layer, typed theme palettes, a finite invitation celebration, local animation preferences, reduced-motion support, and an SVG floral fallback. See `docs/PHASE-13-IMPLEMENTATION.md`, `docs/ROMANTIC-ANIMATION-SYSTEM.md`, and `docs/ANIMATION-PERFORMANCE.md`. Advanced cursor, touch, and section-specific effects remain disabled until they have a clear interaction need and browser coverage.
+
+## Phases 14–18 guest experience
+
+The invitation now includes a venue/travel guide, dress-code and palette guidance, personalized guest-link tooling, browser-local RSVP and guestbook flows, and expanded English/Myanmar labels. See `docs/PHASE-14-18-IMPLEMENTATION.md`, `docs/VENUE-AND-TRAVEL-GUIDE.md`, `docs/DRESS-CODE.md`, and `docs/RSVP-AND-GUESTBOOK.md`. Remote RSVP submission, real guest imports, precise venue coordinates, and third-party map embeds remain disabled until approved infrastructure and data exist.

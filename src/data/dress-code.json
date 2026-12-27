@@ -1,0 +1,67 @@
+{
+  "title": { "en": "Garden formal", "my": "ဥယျာဉ်ပွဲ အခမ်းအနားဝတ်စုံ" },
+  "description": {
+    "en": "Elegant, comfortable, and ready for a garden celebration.",
+    "my": "ဥယျာဉ်ပွဲအတွက် လှပသပ်ရပ်ပြီး သက်တောင့်သက်သာရှိသော ဝတ်စုံများ။"
+  },
+  "palettes": [
+    {
+      "id": "soft-garden",
+      "name": { "en": "Soft garden", "my": "နူးညံ့သော ဥယျာဉ်အရောင်များ" },
+      "colors": ["#e8c5c8", "#d9dfc9", "#f4ead7", "#947246"],
+      "note": {
+        "en": "Blush, sage, ivory, and champagne work beautifully together.",
+        "my": "ပန်းနု၊ စေးဂျ်၊ ဆင်စွယ်နှင့် ရှန်ပိန်ရောင်များ အလွန်လိုက်ဖက်ပါသည်။"
+      }
+    },
+    {
+      "id": "classic-neutral",
+      "name": { "en": "Classic neutral", "my": "ဂန္ထဝင် သဘာဝရောင်များ" },
+      "colors": ["#f7f2e8", "#c9bca8", "#7b6b5b", "#3f3832"],
+      "note": {
+        "en": "Warm neutrals keep the look timeless and polished.",
+        "my": "နွေးထွေးသော သဘာဝရောင်များသည် အချိန်မရွေး လှပသပ်ရပ်စေပါသည်။"
+      }
+    }
+  ],
+  "guides": [
+    {
+      "id": "formal",
+      "title": { "en": "Formal attire", "my": "အခမ်းအနားဝတ်စုံ" },
+      "description": {
+        "en": "Choose a polished outfit that feels comfortable for an outdoor ceremony.",
+        "my": "ပြင်ပအခမ်းအနားအတွက် သက်တောင့်သက်သာရှိပြီး သပ်ရပ်သော ဝတ်စုံကို ရွေးချယ်ပါ။"
+      },
+      "details": [
+        {
+          "en": "Light tailoring, flowing fabrics, and refined accessories are welcome.",
+          "my": "ပေါ့ပါးသော ချုပ်ထည်၊ ပျော့ပျောင်းသောအထည်နှင့် သပ်ရပ်သော အဆင်တန်ဆာများကို ကြိုဆိုပါသည်။"
+        },
+        {
+          "en": "Please choose shoes suitable for garden paths.",
+          "my": "ဥယျာဉ်လမ်းများအတွက် သင့်တော်သော ဖိနပ်ကို ရွေးချယ်ပေးပါ။"
+        }
+      ],
+      "level": "formal"
+    },
+    {
+      "id": "traditional",
+      "title": { "en": "Myanmar traditional", "my": "မြန်မာ့ရိုးရာဝတ်စုံ" },
+      "description": {
+        "en": "Traditional Myanmar attire is warmly welcomed and celebrated.",
+        "my": "မြန်မာ့ရိုးရာဝတ်စုံများကို နွေးထွေးစွာ ကြိုဆိုဂုဏ်ပြုပါသည်။"
+      },
+      "details": [
+        {
+          "en": "Choose colors and fabrics that let you move comfortably.",
+          "my": "လှုပ်ရှားရလွယ်ကူစေမည့် အရောင်နှင့် အထည်အမျိုးအစားကို ရွေးချယ်ပါ။"
+        },
+        {
+          "en": "Your personal and cultural expression is welcome.",
+          "my": "သင်၏ ကိုယ်ပိုင်နှင့် ယဉ်ကျေးမှုဆိုင်ရာ ဖော်ပြမှုကို ကြိုဆိုပါသည်။"
+        }
+      ],
+      "level": "traditional"
+    }
+  ]
+}
