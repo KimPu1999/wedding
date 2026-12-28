@@ -1082,6 +1082,267 @@ blockquote {
   }
 }
 
+/* Global header refinement */
+:root {
+  --header-height: 78px;
+}
+html {
+  scroll-padding-top: var(--header-height);
+}
+section[id] {
+  scroll-margin-top: var(--header-height);
+}
+.wedding-header {
+  height: var(--header-height);
+  min-height: var(--header-height);
+  padding: 0 max(20px, calc((100vw - 1440px) / 2));
+  color: #fffaf0;
+  background: color-mix(in srgb, #302b25 8%, transparent);
+  border-bottom: 1px solid rgba(255, 250, 240, 0.2);
+  transition:
+    height var(--duration-normal) ease,
+    background-color var(--duration-normal) ease,
+    border-color var(--duration-normal) ease,
+    box-shadow var(--duration-normal) ease,
+    color var(--duration-normal) ease;
+}
+.wedding-header.is-scrolled {
+  height: 72px;
+  min-height: 72px;
+  color: var(--heading);
+  background: var(--background);
+  border-bottom-color: var(--accent);
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--heading) 10%, transparent);
+  backdrop-filter: blur(16px);
+}
+html[data-invitation-opening="true"] .wedding-header {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-100%);
+}
+.wedding-header__brand {
+  position: relative;
+  z-index: 1;
+  min-width: 132px;
+  color: inherit;
+}
+.wedding-header__brand .monogram {
+  width: 44px;
+  height: 44px;
+  color: var(--accent);
+  border-color: currentColor;
+  background: color-mix(in srgb, var(--background) 9%, transparent);
+}
+.wedding-header.is-scrolled .wedding-header__brand .monogram {
+  background: transparent;
+}
+.wedding-header__brand .monogram span {
+  color: currentColor;
+  font-family: var(--font-display);
+  font-size: 12px;
+}
+.wedding-header__nav {
+  gap: clamp(14px, 2vw, 30px);
+  overflow: visible;
+}
+.wedding-header .navigation-link {
+  min-height: 40px;
+  color: rgba(255, 250, 240, 0.82);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  transition: color var(--duration-fast) ease;
+}
+.wedding-header.is-scrolled .navigation-link {
+  color: var(--muted);
+}
+.wedding-header .navigation-link:hover,
+.wedding-header .navigation-link:focus-visible,
+.wedding-header .navigation-link.is-active,
+.wedding-header.is-scrolled .navigation-link:hover,
+.wedding-header.is-scrolled .navigation-link:focus-visible,
+.wedding-header.is-scrolled .navigation-link.is-active {
+  color: inherit;
+}
+.wedding-header .navigation-link.is-active:after {
+  bottom: 4px;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(1);
+  animation: header-underline-in var(--duration-normal) ease both;
+}
+.wedding-header__actions {
+  min-width: 132px;
+  gap: 10px;
+}
+.wedding-header__actions .header-actions {
+  gap: 5px;
+}
+.wedding-header .control-button {
+  min-height: 36px;
+  border-color: color-mix(in srgb, currentColor 28%, transparent);
+  color: inherit;
+  background: color-mix(in srgb, var(--background) 8%, transparent);
+  backdrop-filter: blur(8px);
+}
+.wedding-header.is-scrolled .control-button {
+  border-color: var(--border);
+  background: transparent;
+}
+.wedding-header__rsvp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 13px;
+  border: 1px solid var(--accent);
+  color: inherit;
+  font-size: 9px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color var(--duration-fast) ease, color var(--duration-fast) ease;
+}
+.wedding-header__rsvp:hover,
+.wedding-header__rsvp:focus-visible {
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+.menu-toggle {
+  border-color: currentColor;
+  color: inherit;
+  background: color-mix(in srgb, var(--background) 10%, transparent);
+}
+.mobile-menu {
+  background: color-mix(in srgb, #211b16 58%, transparent);
+  backdrop-filter: blur(8px);
+  animation: mobile-menu-fade var(--duration-normal) ease both;
+}
+.mobile-menu__panel {
+  width: min(100%, 500px);
+  min-height: 100%;
+  margin-left: auto;
+  padding: 88px clamp(24px, 8vw, 56px) max(30px, env(safe-area-inset-bottom));
+  border-left: 1px solid var(--accent);
+  box-shadow: -18px 0 42px color-mix(in srgb, var(--heading) 14%, transparent);
+  animation: mobile-menu-drawer-in var(--duration-normal) cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.mobile-menu__close {
+  top: max(18px, env(safe-area-inset-top));
+  right: 20px;
+  border-color: var(--border);
+}
+.mobile-menu__nav {
+  gap: 7px;
+}
+.mobile-menu__nav .navigation-link {
+  width: 100%;
+  justify-content: center;
+  min-height: 52px;
+  padding-inline: 10px;
+  color: var(--heading);
+  font-family: var(--font-heading);
+  font-size: clamp(21px, 5vw, 30px);
+  line-height: 1.5;
+}
+html:lang(my) .wedding-header .navigation-link,
+html:lang(my) .wedding-header__rsvp {
+  letter-spacing: normal;
+}
+html:lang(my) .mobile-menu__nav .navigation-link {
+  font-family: var(--font-myanmar-heading);
+  font-size: clamp(18px, 4.8vw, 27px);
+  line-height: 1.7;
+}
+@keyframes header-underline-in {
+  from { transform: scaleX(0.15); opacity: 0; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+@keyframes mobile-menu-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes mobile-menu-drawer-in {
+  from { opacity: 0; transform: translateX(32px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@media (max-width: 1180px) {
+  .wedding-header__nav {
+    gap: 10px;
+  }
+  .wedding-header .navigation-link {
+    font-size: 9px;
+    letter-spacing: 0.06em;
+  }
+  .wedding-header__rsvp {
+    display: none;
+  }
+}
+@media (max-width: 920px) {
+  :root { --header-height: 70px; }
+  .wedding-header {
+    height: var(--header-height);
+    min-height: var(--header-height);
+    padding-inline: 16px;
+    background: color-mix(in srgb, var(--background) 94%, transparent);
+    border-bottom-color: var(--border);
+    color: var(--heading);
+    backdrop-filter: blur(16px);
+  }
+  .wedding-header.is-scrolled {
+    height: var(--header-height);
+    min-height: var(--header-height);
+  }
+  .wedding-header__brand {
+    position: absolute;
+    left: 50%;
+    min-width: 0;
+    transform: translateX(-50%);
+  }
+  .wedding-header__brand .monogram {
+    width: 40px;
+    height: 40px;
+  }
+  .wedding-header__nav--desktop {
+    display: none;
+  }
+  .wedding-header__actions {
+    min-width: 0;
+    margin-left: auto;
+  }
+  .wedding-header__actions .header-actions {
+    display: flex;
+  }
+  .wedding-header__actions .header-actions .control-button:nth-child(2) {
+    display: none;
+  }
+  .wedding-header .control-button {
+    width: 40px;
+    min-height: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+  .wedding-header .control-button span {
+    display: none;
+  }
+  .menu-toggle {
+    position: absolute;
+    left: 16px;
+    display: flex;
+    width: 40px;
+    height: 40px;
+  }
+  html[data-invitation-opening="true"] .wedding-header { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wedding-header,
+  .mobile-menu,
+  .mobile-menu__panel,
+  .wedding-header .navigation-link.is-active:after {
+    animation: none;
+    transition: none;
+  }
+}
+
 /* Heart welcome experience */
 .heart-welcome-screen {
   position: fixed;
@@ -3915,4 +4176,104 @@ figcaption {
   .invitation-tools {
     bottom: max(68px, calc(env(safe-area-inset-bottom) + 58px));
   }
+}
+
+/* Keep the header contract last so component-specific legacy rules cannot undo it. */
+.wedding-header {
+  height: var(--header-height);
+  min-height: var(--header-height);
+  padding: 0 max(20px, calc((100vw - 1440px) / 2));
+  color: #fffaf0;
+  background: color-mix(in srgb, #302b25 8%, transparent);
+  border-bottom: 1px solid rgba(255, 250, 240, 0.2);
+}
+.wedding-header.is-scrolled {
+  height: 72px;
+  min-height: 72px;
+  padding-block: 0;
+  color: var(--heading);
+  background: var(--background);
+  border-bottom-color: var(--accent);
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--heading) 10%, transparent);
+}
+html[data-invitation-opening="true"] .wedding-header {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-100%);
+}
+.wedding-header__nav { gap: clamp(14px, 2vw, 30px); overflow: visible; }
+.wedding-header .navigation-link {
+  min-height: 40px;
+  color: rgba(255, 250, 240, 0.82);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.wedding-header.is-scrolled .navigation-link { color: var(--muted); }
+.wedding-header .navigation-link:hover,
+.wedding-header .navigation-link:focus-visible,
+.wedding-header .navigation-link.is-active { color: inherit; }
+.wedding-header .navigation-link.is-active:after {
+  bottom: 4px;
+  height: 2px;
+  background: var(--accent);
+  animation: header-underline-in var(--duration-normal) ease both;
+}
+.wedding-header__rsvp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 13px;
+  border: 1px solid var(--accent);
+  color: inherit;
+  font-size: 9px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.wedding-header__rsvp:hover,
+.wedding-header__rsvp:focus-visible { color: var(--primary-foreground); background: var(--primary); }
+.wedding-header .control-button { border-color: color-mix(in srgb, currentColor 28%, transparent); color: inherit; }
+.wedding-header.is-scrolled .control-button { border-color: var(--border); }
+.mobile-menu { background: color-mix(in srgb, #211b16 58%, transparent); backdrop-filter: blur(8px); }
+.mobile-menu__panel {
+  width: min(100%, 500px);
+  min-height: 100%;
+  margin-left: auto;
+  padding: 88px clamp(24px, 8vw, 56px) max(30px, env(safe-area-inset-bottom));
+  border-left: 1px solid var(--accent);
+  box-shadow: -18px 0 42px color-mix(in srgb, var(--heading) 14%, transparent);
+  animation: mobile-menu-drawer-in var(--duration-normal) cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.mobile-menu__nav .navigation-link { width: 100%; justify-content: center; min-height: 52px; line-height: 1.5; }
+html:lang(my) .wedding-header .navigation-link,
+html:lang(my) .wedding-header__rsvp { letter-spacing: normal; }
+html:lang(my) .mobile-menu__nav .navigation-link {
+  font-family: var(--font-myanmar-heading);
+  font-size: clamp(18px, 4.8vw, 27px);
+  line-height: 1.7;
+}
+@media (max-width: 1180px) {
+  .wedding-header__nav { gap: 10px; }
+  .wedding-header .navigation-link { font-size: 9px; letter-spacing: 0.06em; }
+  .wedding-header__rsvp { display: none; }
+}
+@media (max-width: 920px) {
+  :root { --header-height: 70px; }
+  .wedding-header,
+  .wedding-header.is-scrolled { height: var(--header-height); min-height: var(--header-height); padding-inline: 16px; color: var(--heading); background: color-mix(in srgb, var(--background) 94%, transparent); border-bottom-color: var(--border); backdrop-filter: blur(16px); }
+  .wedding-header__brand { position: absolute; left: 50%; min-width: 0; transform: translateX(-50%); }
+  .wedding-header__nav--desktop { display: none; }
+  .wedding-header__actions { min-width: 0; margin-left: auto; }
+  .wedding-header__actions .header-actions { display: flex; }
+  .wedding-header__actions .header-actions .control-button:nth-child(2) { display: none; }
+  .wedding-header .control-button { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
+  .wedding-header .control-button span { display: none; }
+  .menu-toggle { position: absolute; left: 16px; display: flex; width: 40px; height: 40px; }
+  html[data-invitation-opening="true"] .wedding-header { display: none; }
+}
+@keyframes header-underline-in { from { transform: scaleX(0.15); opacity: 0; } to { transform: scaleX(1); opacity: 1; } }
+@keyframes mobile-menu-drawer-in { from { opacity: 0; transform: translateX(32px); } to { opacity: 1; transform: translateX(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .wedding-header, .mobile-menu__panel, .wedding-header .navigation-link.is-active:after { animation: none; transition: none; }
 }

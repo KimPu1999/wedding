@@ -92,15 +92,6 @@ export const weddingNavigation: readonly WeddingNavigationItem[] = [
     placement: ["desktop", "tablet", "mobile", "footer"],
   },
   {
-    id: "gallery",
-    sectionId: "gallery",
-    labelKey: "gallery",
-    enabled: false,
-    order: 12,
-    placement: ["desktop", "tablet", "mobile", "footer"],
-    featureKey: "gallery",
-  },
-  {
     id: "rsvp",
     sectionId: "rsvp",
     labelKey: "rsvp",
@@ -123,4 +114,12 @@ export function getNavigationItems(
         (!item.featureKey || features[item.featureKey]),
     )
     .sort((a, b) => a.order - b.order);
+}
+
+const headerSectionIds = new Set(["top", "couple", "love-story", "events", "gallery", "venue", "rsvp"]);
+export function getHeaderNavigationItems(features: WeddingConfig["features"]) {
+  const items = getNavigationItems("desktop", features).filter((item) => headerSectionIds.has(item.sectionId));
+  const rsvp = weddingNavigation.find((item) => item.sectionId === "rsvp");
+  if (rsvp && features.rsvp && !items.some((item) => item.sectionId === "rsvp")) items.push(rsvp);
+  return items.sort((a, b) => a.order - b.order);
 }

@@ -3,7 +3,7 @@ import { X } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { useBodyScrollLock } from "@/hooks/useBodyScrollLock";
 import { useInvitation } from "@/contexts/InvitationContext";
-import { getNavigationItems } from "@/config/navigation.config";
+import { getHeaderNavigationItems } from "@/config/navigation.config";
 import data from "@/data/wedding.json";
 import type { WeddingConfig } from "@/types/wedding";
 import { Monogram, Divider, FloralCorners } from "@/components/decorations/Ornaments";
@@ -48,7 +48,7 @@ export function MobileMenu({
     return () => document.removeEventListener("keydown", onKey);
   }, [open, onClose]);
   if (!open) return null;
-  const items = getNavigationItems("mobile", (data as WeddingConfig).features);
+  const items = getHeaderNavigationItems((data as WeddingConfig).features);
   return (
     <div
       className="mobile-menu"

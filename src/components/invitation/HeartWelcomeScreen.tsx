@@ -49,6 +49,8 @@ export function HeartWelcomeScreen({ onComplete }: { onComplete: () => void }) {
   };
 
   useEffect(() => {
+    if (show) document.documentElement.dataset.invitationOpening = "true";
+    else delete document.documentElement.dataset.invitationOpening;
     const handleReplay = () => {
       if (timer.current) window.clearTimeout(timer.current);
       setOpening(false);
@@ -59,8 +61,9 @@ export function HeartWelcomeScreen({ onComplete }: { onComplete: () => void }) {
     return () => {
       if (timer.current) window.clearTimeout(timer.current);
       window.removeEventListener("everafter:replay", handleReplay);
+      delete document.documentElement.dataset.invitationOpening;
     };
-  }, [replay]);
+  }, [replay, show]);
 
   if (!show) return null;
   return (

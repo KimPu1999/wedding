@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import data from "@/data/wedding.json";
 import type { WeddingConfig } from "@/types/wedding";
 import { weddingHeaderConfig } from "@/config/header.config";
-import { getNavigationItems } from "@/config/navigation.config";
+import { getHeaderNavigationItems } from "@/config/navigation.config";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { getSectionIds } from "@/lib/navigation";
 import { Monogram } from "@/components/decorations/Ornaments";
@@ -21,7 +21,7 @@ export function WeddingHeader() {
   const [scrolled, setScrolled] = useState(false);
   const active = useActiveSection(SECTION_IDS);
   const wedding = data as WeddingConfig;
-  const items = getNavigationItems("desktop", wedding.features);
+  const items = getHeaderNavigationItems(wedding.features);
   useEffect(() => {
     const listener = () => setScrolled(window.scrollY > weddingHeaderConfig.scrollThreshold);
     listener();
@@ -32,10 +32,11 @@ export function WeddingHeader() {
     <>
       <header
         className={`wedding-header wedding-header--${weddingHeaderConfig.variant} ${scrolled ? "is-scrolled" : ""}`}
+        aria-label="EVERAFTER wedding navigation"
       >
         <a className="wedding-header__brand" href="#top" aria-label="EVERAFTER — home">
           <Monogram initials={wedding.couple.initials} />
-          <span>EVERAFTER</span>
+          {weddingHeaderConfig.branding.showWordmark && <span>EVERAFTER</span>}
         </a>
         <nav
           className="wedding-header__nav wedding-header__nav--desktop"
@@ -52,6 +53,9 @@ export function WeddingHeader() {
         </nav>
         <div className="wedding-header__actions">
           <HeaderActions showShare={weddingHeaderConfig.actions.showShareButton} />
+          <a className="wedding-header__rsvp" href="#rsvp">
+            {t("rsvp")}
+          </a>
           <button
             className="menu-toggle"
             ref={menuButtonRef}
