@@ -1,9 +1,7 @@
+import { CoupleMonogram } from "@/components/logo/CoupleMonogram";
+
 export function Monogram({ initials }: { initials: string }) {
-  return (
-    <div className="monogram" aria-label={`Wedding monogram ${initials}`}>
-      <span>{initials}</span>
-    </div>
-  );
+  return <CoupleMonogram initials={initials} className="monogram" />;
 }
 export function FloralCorners() {
   return (

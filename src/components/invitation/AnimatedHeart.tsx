@@ -1,6 +1,7 @@
 "use client";
 
 import type { KeyboardEvent } from "react";
+import { HeartMonogram } from "@/components/logo/HeartMonogram";
 
 type AnimatedHeartProps = {
   initials: string;
@@ -38,7 +39,7 @@ export function AnimatedHeart({ initials, opening, disabled = false, onOpen }: A
           <path d="M100 166C88 155 20 111 20 57C20 25 44 9 70 9c15 0 27 8 30 20 3-12 15-20 30-20 26 0 50 16 50 48 0 54-68 98-80 109Z" />
         </svg>
       </span>
-      <span className="animated-heart__monogram">{initials}</span>
+      <HeartMonogram initials={initials} className="animated-heart__monogram" />
       <span className="animated-heart__shine" aria-hidden="true" />
     </button>
   );

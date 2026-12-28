@@ -4277,3 +4277,122 @@ html:lang(my) .mobile-menu__nav .navigation-link {
 @media (prefers-reduced-motion: reduce) {
   .wedding-header, .mobile-menu__panel, .wedding-header .navigation-link.is-active:after { animation: none; transition: none; }
 }
+
+/* Luxury SVG logo system */
+.wedding-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--heading);
+  line-height: 1;
+}
+.wedding-logo--watermark { opacity: 0.18; }
+.wedding-logo--midnight { color: #f9f3e9; }
+.couple-monogram {
+  display: block;
+  width: 76px;
+  height: 76px;
+  overflow: visible;
+  color: var(--color-heading);
+  flex: 0 0 auto;
+}
+.couple-monogram__outer,
+.couple-monogram__inner {
+  fill: none;
+  stroke: var(--color-accent);
+}
+.couple-monogram__outer { stroke-width: 1.2; }
+.couple-monogram__inner { stroke-width: 0.55; opacity: 0.72; }
+.couple-monogram__initial {
+  fill: var(--color-heading);
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 400;
+  letter-spacing: -0.12em;
+}
+.couple-monogram__initial--first { fill: var(--color-primary); }
+.couple-monogram__initial--second { fill: var(--color-heading); }
+.couple-monogram__initial.is-dark { fill: #f9f3e9; }
+.couple-monogram__initial--first.is-dark { fill: #d6b782; }
+.couple-monogram__join {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+}
+.couple-monogram__dot { fill: var(--color-accent); }
+.couple-monogram__heart {
+  fill: color-mix(in srgb, #b87383 72%, var(--color-accent));
+  stroke: var(--color-accent);
+  stroke-width: 1;
+}
+.couple-monogram__botanical {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1;
+}
+.couple-monogram--compact,
+.couple-monogram--mobile,
+.couple-monogram--favicon {
+  width: 48px;
+  height: 48px;
+}
+.couple-monogram--compact .couple-monogram__initial,
+.couple-monogram--mobile .couple-monogram__initial,
+.couple-monogram--favicon .couple-monogram__initial {
+  font-size: 58px;
+}
+.couple-monogram--heart { width: 86px; height: 86px; }
+.couple-monogram--footer { width: 106px; height: 106px; }
+.couple-monogram--watermark { width: 180px; height: 180px; }
+.logo-wordmark {
+  color: currentColor;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+}
+.animated-logo { animation: logo-breathe 4s ease-in-out infinite; }
+.monogram.couple-monogram {
+  width: 62px;
+  height: 62px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.monogram.couple-monogram:after { display: none; }
+.wedding-header__brand .monogram.couple-monogram {
+  width: 44px;
+  height: 44px;
+}
+.wedding-header__brand .monogram.couple-monogram .couple-monogram__initial { font-size: 54px; }
+.mobile-menu .monogram.couple-monogram { width: 74px; height: 74px; }
+.wedding-footer .monogram.couple-monogram { width: 104px; height: 104px; }
+.animated-heart__monogram.couple-monogram {
+  position: absolute;
+  z-index: 3;
+  inset: 62px 0 auto;
+  width: 76px;
+  height: 76px;
+  margin: auto;
+  pointer-events: none;
+  transition: opacity 420ms ease, transform 700ms ease;
+}
+.animated-heart.is-opening .animated-heart__monogram.couple-monogram {
+  opacity: 0;
+  transform: scale(1.35);
+}
+@keyframes logo-breathe {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+@media (max-width: 920px) {
+  .wedding-header__brand .monogram.couple-monogram { width: 40px; height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .animated-logo { animation: none; }
+  .animated-heart__monogram.couple-monogram { transition: none; }
+}
