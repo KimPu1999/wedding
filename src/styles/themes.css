@@ -1,20 +1,20 @@
 html[data-theme="royal-ivory-gold"] {
-  --background: #fffcf5;
-  --foreground: #49392c;
-  --surface: #f4ecdf;
-  --elevated-surface: #ffffff;
-  --primary: #947246;
-  --primary-foreground: #fffdf8;
-  --secondary: #efe5d1;
+  --background: #faf7f0;
+  --foreground: #302b25;
+  --surface: #f1ebe1;
+  --elevated-surface: #fffdfa;
+  --primary: #80623d;
+  --primary-foreground: #ffffff;
+  --secondary: #ede4d5;
   --secondary-foreground: #49392c;
-  --accent: #c5a572;
-  --accent-foreground: #49392c;
-  --heading: #49392c;
-  --muted: #786c60;
-  --border: #dfd2ba;
-  --divider: #e7dcc8;
-  --focus-ring: #947246;
-  --overlay: rgba(73, 57, 44, 0.5);
+  --accent: #c4a16c;
+  --accent-foreground: #302b25;
+  --heading: #302b25;
+  --muted: #625950;
+  --border: #e2d6c4;
+  --divider: #ebe3d7;
+  --focus-ring: #80623d;
+  --overlay: rgba(48, 43, 37, 0.52);
 }
 html[data-theme="romantic-rose"] {
   --background: #fff5f7;
@@ -126,21 +126,21 @@ html[data-theme="midnight-romance"] {
 }
 
 html[data-appearance="dark"][data-theme="royal-ivory-gold"] {
-  --background: #251e1a;
-  --foreground: #f4ecdf;
-  --surface: #342922;
-  --elevated-surface: #403229;
-  --secondary: #44362c;
-  --secondary-foreground: #f4ecdf;
-  --primary: #d5b57f;
-  --primary-foreground: #251e1a;
-  --accent: #d5b57f;
-  --accent-foreground: #251e1a;
-  --heading: #fff8ec;
-  --muted: #c8b8a4;
-  --border: #665441;
-  --divider: #59493b;
-  --focus-ring: #e6c991;
+  --background: #171715;
+  --foreground: #f5eee2;
+  --surface: #302c26;
+  --elevated-surface: #24231f;
+  --secondary: #3a332a;
+  --secondary-foreground: #f5eee2;
+  --primary: #d6b782;
+  --primary-foreground: #241e17;
+  --accent: #c4a16c;
+  --accent-foreground: #171715;
+  --heading: #f9f3e9;
+  --muted: #d5c9b8;
+  --border: #4b4135;
+  --divider: #40382f;
+  --focus-ring: #d6b782;
 }
 html[data-appearance="dark"][data-theme="romantic-rose"] {
   --background: #2c1d22;
@@ -229,6 +229,25 @@ html[data-appearance="dark"][data-theme="classic-white"] {
 }
 html[data-appearance="system"][data-theme="royal-ivory-gold"] {
   color-scheme: light;
+}
+
+/* Expose one semantic API to new and legacy components alike. */
+html[data-theme] {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--elevated-surface);
+  --color-surface-muted: var(--surface);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-heading: var(--heading);
+  --color-body: var(--muted);
+  --color-border: var(--border);
+  --color-ring: var(--focus-ring);
+  --color-decoration: var(--accent);
 }
 @media (prefers-color-scheme: dark) {
   html[data-appearance="system"] {
